@@ -1,0 +1,44 @@
+{
+  "output_dir": "experiments/qwen_sonnet_optimizer_memorization",
+  "requested_model": "Qwen/Qwen3.5-0.8B",
+  "fallback_models": [
+    "Qwen/Qwen3-0.6B",
+    "Qwen/Qwen2.5-0.5B",
+    "Qwen/Qwen2.5-0.5B-Instruct"
+  ],
+  "epochs": 50,
+  "batch_size": 1,
+  "grad_accum_steps": 4,
+  "max_seq_len": 1024,
+  "eval_subset_size": 24,
+  "seed": 20260505,
+  "optimal_mlp_lr_source": "artifacts/steepest_norms_momentum_comparison/momentum_comparison_report.md",
+  "optimal_mlp_lr_choice": 0.189144,
+  "optimal_mlp_lr_choice_rationale": "Chose no_momentum/normal/nuclear best_lr because the requested steepest optimizers use no momentum and normal MNIST is the closest non-random-label MLP setting in the report.",
+  "transformer_lr": 0.00189144,
+  "transformer_lr_semantics": "shared peak learning rate under the scheduler",
+  "weight_decay": 0.0,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "custom_optimizer_momentum": 0.0,
+  "ns_steps": 20,
+  "max_new_tokens_preservation": 512,
+  "max_new_tokens_sonnet": 256,
+  "gradient_clipping": null,
+  "scheduler": "linear_warmup_cosine",
+  "warmup_ratio": 0.1,
+  "min_warmup_steps": 20,
+  "min_lr_ratio": 0.1,
+  "precision": "bf16_if_cuda_else_fp32",
+  "checkpoint_policy": "final",
+  "template": "User: Recite Shakespeare's Sonnet {number}.\nAssistant: {sonnet}",
+  "prompt_template": "User: Recite Shakespeare's Sonnet {number}.\nAssistant:",
+  "preservation_prompt_template": "User: {prompt}\nAssistant:",
+  "optimizers": [
+    "adam",
+    "nuclear_product_steepest_step",
+    "sign_steepest_step"
+  ]
+}

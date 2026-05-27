@@ -1,0 +1,23 @@
+{
+  "prompt_template": "User: {prompt}\nAssistant:",
+  "base_prompts": [
+    "Explain how a city should design a public transportation system for the next 30 years.",
+    "Write a detailed guide to maintaining a home vegetable garden.",
+    "Describe the history and practical uses of encryption.",
+    "Explain how to plan a long-distance hiking trip safely.",
+    "Give a comprehensive overview of the water cycle and climate interactions.",
+    "Explain how a small business should approach inventory management.",
+    "Describe the scientific method and how it applies to everyday decision-making.",
+    "Write a detailed explanation of how electric grids balance supply and demand."
+  ],
+  "effective_prompts": [
+    "User: Explain how a city should design a public transportation system for the next 30 years.\nAssistant:",
+    "User: Write a detailed guide to maintaining a home vegetable garden.\nAssistant:",
+    "User: Describe the history and practical uses of encryption.\nAssistant:",
+    "User: Explain how to plan a long-distance hiking trip safely.\nAssistant:",
+    "User: Give a comprehensive overview of the water cycle and climate interactions.\nAssistant:",
+    "User: Explain how a small business should approach inventory management.\nAssistant:",
+    "User: Describe the scientific method and how it applies to everyday decision-making.\nAssistant:",
+    "User: Write a detailed explanation of how electric grids balance supply and demand.\nAssistant:"
+  ]
+}

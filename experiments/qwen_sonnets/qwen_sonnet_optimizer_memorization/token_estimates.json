@@ -1,0 +1,5 @@
+{
+  "model_id_for_tokenization": "Qwen/Qwen3.5-0.8B",
+  "total_sonnet_tokens": 25104,
+  "eval_subset_completion_tokens": 3838
+}

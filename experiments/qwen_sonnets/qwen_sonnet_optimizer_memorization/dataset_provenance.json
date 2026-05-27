@@ -1,0 +1,42 @@
+{
+  "source": "https://www.gutenberg.org/files/1041/1041-0.txt",
+  "source_note": "Project Gutenberg ebook 1041, public-domain Shakespeare sonnets.",
+  "cleaning_steps": [
+    "Removed Project Gutenberg start marker.",
+    "Removed title/byline material.",
+    "Parsed roman-numeral sonnet headings I through CLIV.",
+    "Removed non-sonnet footer material after the last sonnet if present.",
+    "Preserved punctuation, capitalization, and line breaks except stripping trailing whitespace and blank separator lines."
+  ],
+  "num_sonnets": 154,
+  "line_count_min": 12,
+  "line_count_max": 15,
+  "eval_subset_numbers": [
+    10,
+    13,
+    14,
+    15,
+    16,
+    21,
+    32,
+    49,
+    52,
+    58,
+    60,
+    61,
+    72,
+    74,
+    76,
+    78,
+    88,
+    94,
+    101,
+    127,
+    133,
+    136,
+    144,
+    150
+  ],
+  "formatting_template": "User: Recite Shakespeare's Sonnet {number}.\nAssistant: {sonnet}",
+  "prompt_template": "User: Recite Shakespeare's Sonnet {number}.\nAssistant:"
+}

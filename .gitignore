@@ -1,0 +1,51 @@
+# Python/runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated experiment outputs
+artifacts/
+results/
+logs/
+checkpoints/
+runs/
+wandb/
+lightning_logs/
+outputs/
+data/
+models/
+*.log
+*.jsonl
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.html
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Model/checkpoint binaries
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# Local tooling
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
